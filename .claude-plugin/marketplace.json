@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-mods",
+  "owner": { "name": "KeatonHargett" },
+  "plugins": [
+    {
+      "name": "model-router",
+      "source": "./model-router",
+      "description": "Routes simple prompts to Haiku to save usage limits; /router on|off|stats."
+    },
+    {
+      "name": "pixel-crew",
+      "source": "./pixel-crew",
+      "description": "Pixel-art pane of your main agent and subagents, showing what each is doing; /crew."
+    }
+  ]
+}

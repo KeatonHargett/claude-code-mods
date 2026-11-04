@@ -1,0 +1,1 @@
+{ "name": "pixel-crew", "version": "0.1.0", "description": "A pixel-art pane of your main agent and every subagent, each sprite showing what it is doing right now.", "types": "./types/index.d.ts" }
