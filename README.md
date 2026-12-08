@@ -16,4 +16,6 @@ At the prompt of a terminal Claude Code session:
 
 Each command asks to add the marketplace (answer `y`), then asks for a scope (user scope is the usual choice).
 
-This repository is private. You need a GitHub account with read access to it, and git set up on your computer for github.com (for example `gh auth login` followed by `gh auth setup-git`).
+## License
+
+MIT. See [LICENSE](LICENSE).
